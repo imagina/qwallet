@@ -118,7 +118,7 @@ export default {
         },
         getDataForm: (data) => {
           return new Promise((resolve, reject) => {
-            if (data.entityId) data.entityType = 'Modules\\User\\Entities\\Sentinel\\User';
+            if (data.entityId) data.entityType = 'Modules\\User\\Models\\Sentinel\\User';
             resolve(data);
           });
         }
